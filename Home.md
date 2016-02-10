@@ -1,1 +1,5 @@
-Details and shit
+Created by:
+Scott McCartney
+Dharini Parthasarathy
+Adin Richardson
+Ryan Sunderhaus
