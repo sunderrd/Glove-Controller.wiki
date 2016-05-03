@@ -1,4 +1,4 @@
 ### Contents:
 - [Proposal](https://github.com/sunderrd/Glove-Controller/wiki/The-Plan)
-- [Design] with names of who did it
+- [Design] (https://github.com/sunderrd/Glove-Controller/wiki/The-Design)
 - known issues
