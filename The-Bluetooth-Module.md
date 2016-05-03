@@ -1,3 +1,5 @@
+## Bluefruit EZ-Key
+
 ![Bluefruit EZ-Key](https://cdn-learn.adafruit.com/guides/images/000/000/379/medium800/1535_LRG.jpg?1448301430)  
 [ Image from [Adafruit.com](https://learn.adafruit.com/introducing-bluefruit-ez-key-diy-bluetooth-hid-keyboard/overview) ]
 
