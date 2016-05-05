@@ -9,6 +9,24 @@ A Bluefruit EZ-Key was used as the bluetooth module to communicate with a person
 
 The device is intended to allow keyboard use sans-microcontroller, as it has active-low pins that can send one of twelve keyboard commands to the paired device. The device also allows for additional commands to be sent through the use of the serial pins and a micro controller. For this project, the Arduino LilyPad sends such commands to the Bluefruit in order to access the mouse commands.
 
+In order to do this, the `mouse_command()` function is used, as provided by Adafruit in the chip documentation:
+
+    void mouse_command(uint8_t buttons, uint8_t x, uint8_t y) {
+      Serial.write(0xFD);
+      Serial.write((byte)0x00);
+      Serial.write((byte)0x03);
+      Serial.write(buttons);
+      Serial.write(x);
+      Serial.write(y);
+      Serial.write((byte)0x00);
+      Serial.write((byte)0x00);
+      Serial.write((byte)0x00);
+    }
+
+The function takes three parameters: two values for x and y mouse movement magnitudes and direction, and one value with the button commands. The mouse movement parameters are values from -127 to 127, corresponding to the relative movement of the mouse from its current position. These values are calculated in the [gyroscope functions](https://github.com/sunderrd/Glove-Controller/wiki/The-Gyroscope-and-Accelerometer). The button commands are made by bit shifting values for the left and right clicks (left is the least significant bit; right is the second least significant bit). The [flex sensor functions](https://github.com/sunderrd/Glove-Controller/wiki/The-Flex-Sensors) calculate these values.
+
+For more details about the chip and how it is used for a bluetooth mouse, see the [bluetooth mouse project](https://github.com/sunderrd/Bluetooth-Mouse/wiki).
+
 ## Sources:
 - [Bluetooth Mouse Project](https://github.com/sunderrd/Bluetooth-Mouse/wiki) by Ryan Sunderhaus
 - [Bluetooth EZ-Key](https://www.adafruit.com/products/1535)
