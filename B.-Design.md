@@ -12,6 +12,9 @@
 
 Total price: $?
 
+##Time Spent (maybe a table here? (Dharini lets see your table skills))
+
+
 ## Some more
 
 ## Sources
