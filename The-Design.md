@@ -1,1 +1,15 @@
-The design of our bluetooth mouse glove has 4 main parts that are integrated on an Arduino Lilypad. The four main components are separated below by their main contributor and includes the group members breakdown of the component's part in the circuit and code. 
+## Parts
+- Arduino LilyPad
+- 3 flex sensors
+- Accelerometer/Gyroscope
+- Bluefruit EZ-Key
+- 2 vibration motors
+
+
+
+## Sources
+- [Arduino LilyPad]()
+- [Flex sensors]()
+- [Accelerometer/Gyroscope]()
+- [Bluefruit EZ-Key](https://www.adafruit.com/products/1535)
+- [Vibration motors]()
