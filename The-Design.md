@@ -7,7 +7,7 @@
 - Red LED ($?)
 - ? ?Ω resistors ($?)
 - Glove ($1.69)
-- Countless hours of Adin's time sewing (priceless)
+- Countless hours of Adin's time sewing (priceless)  
 Total price: $?
 
 
