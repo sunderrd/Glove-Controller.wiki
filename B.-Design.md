@@ -1,6 +1,7 @@
 ## Parts
-- Arduino LilyPad ($?)
-- 3 flex sensors ($? each)
+- Arduino LilyPad ($12.99)
+- LilyPad FTDI Basic Breakout Board($16.95)
+- 3 flex sensors ($12.95 each 4.4", $7.95 each 2.2")
 - Accelerometer/Gyroscope ($?)
 - Bluefruit EZ-Key ($19.95)
 - 2 vibration motors ($1.95 each)
@@ -14,8 +15,9 @@ Total price: $?
 ## Some more
 
 ## Sources
-- [Arduino LilyPad]()
-- [Flex sensors]()
+- [Arduino LilyPad](http://www.amazon.com/FICBOX®-LilyPad-Arduino-Board-ATmega328P/dp/B016KA735I?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o04_s00)
+-[LilyPad FTDI Breakout](http://www.amazon.com/LilyPad-FTDI-Basic-Breakout-5V/dp/B005K0MYPE?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00)
+- [Flex sensors](http://www.amazon.com/SPECTRA-SYMBOL-FS-L-0112-103-ST-SYMBOLFLEX-SENSOR/dp/B005T8743E?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s01)
 - [Accelerometer/Gyroscope]()
 - [Bluefruit EZ-Key](https://www.adafruit.com/products/1535)
 - [Vibration motors]()
