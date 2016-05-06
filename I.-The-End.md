@@ -6,7 +6,7 @@ The biggest issue we faced was working through the learning curve of a new way t
 ## The Demo
 Our demo is a video of a user manipulating a game of chess using the glove.
 
-<a href="https://www.youtube.com/watch?v=Ed4HXZvuzWE&feature=youtu.be">![](https://github.com/sunderrd/Glove-Controller/blob/master/Pictures/Screenshot%202016-05-06%2018.27.09.png)</a>
+<a href="https://www.youtube.com/watch?v=Ed4HXZvuzWE&feature=youtu.be" target="_blank">![](https://github.com/sunderrd/Glove-Controller/blob/master/Pictures/Screenshot%202016-05-06%2018.27.09.png)</a>
 
 ####Transcript
 
