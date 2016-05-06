@@ -1,7 +1,7 @@
 Main Contributor: Adin Richardson
 
 ##Spectra Symbol Flex Sensors
-Flex sensors can come from many different brands, for this project Spectra Symbol flex sensors are used. They can be purchased in a variety of sizes ranging from one to five inches. The sensors can be uni-directional or bi-directional and go from about 10k ohms (+/- 30%) when flat to at least twice the flat resistance when fully bent. A 2.2 inch one and two 4.4 inch sensors are used here for the thumb, pointer and middle finger respectively. All three are uni-directional and can be seen in the image below. For the bend to be detected the side with the squares needs to be facing out in the bend.
+Flex sensors are made by many different brands, but for this project Spectra Symbol flex sensors are used. They can be purchased in a variety of sizes ranging from one to five inches. The sensors can be uni-directional or bi-directional and go from about 10k ohms (+/- 30%) when flat to at least twice the flat resistance when fully bent. One 2.2 inch sensor and two 4.4 inch sensors are used here for the thumb, pointer and middle finger respectively. All three are uni-directional and one can be seen in the image below. For the bend to be detected the side with the squares needs to be facing out in the bend.
 
 ![](https://github.com/richar66/FlexSensors-Midterm/blob/master/flexsensors.png)
 
