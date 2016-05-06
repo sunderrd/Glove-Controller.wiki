@@ -10,6 +10,8 @@ This tiny motor is perfect for near-silent, but most importantly, haptic indicat
 
 Here is a link to the code for the vibration motor: [CODE](https://github.com/sunderrd/Glove-Controller/blob/master/LilyPad/Vibration.ino)
 
+We use the analogWrite(pin, value) function to send a PWM value to the vibration motor. We increase the PWM value incrementally to drive the motor up from rest to its highest speed. This is done to emulate the effect of a click. Specifically, we do this whenever there is a left click.
+
 #Modification
 
 In my midterm project, I used the DRV2605 Haptic Motor Driver to control the vibration motor. To use the motor driver, we needed the A4 and A5 pins. Unfortunately, the gyroscope needed the same pins to work as well. Originally, we planned on connecting the motor driver to the Arduino Uno and the gyroscope to the Arduino Lilypad. We then modified our project so that all components connected to only the Lilypad. This was done to increase the usability of the glove. In order to do this, we decided to use just the vibration motor and not the motor driver.  
