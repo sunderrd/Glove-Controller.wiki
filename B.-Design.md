@@ -18,6 +18,8 @@ Check out my skills -Dharini
 
 BEAUTIFUL <3 -Adin
 
+It sucks </3 - Ryan
+
 Contri| Time
 --- | ---
 What | Do   
