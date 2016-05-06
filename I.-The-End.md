@@ -10,7 +10,7 @@ Our demo is a video of a user manipulating a game of chess using the glove.
 
 ####Transcript
 
-    Hello everybody, and welcome to the demo of our ECE 387 Group Project—the Glove-Controlled Mouse. In this demonstration,    we will be showing the different effects and features of our mouse. Throughout the video, you will be able to see how the movements of the user’s hand, in this case Ryan’s, controls the movement of the mouse on the screen. You will also be able to see Ryan left-click on various objects and links, and later on, right-click on a sentence to define a word. I hope you enjoy!  
+    Hello everybody, and welcome to the demo of our ECE 387 Group Project—the Glove-Controlled Mouse. In this demonstration,        we will be showing the different effects and features of our mouse. Throughout the video, you will be able to see how the     movements of the user’s hand, in this case Ryan’s, controls the movement of the mouse on the screen. You will also be able     to see Ryan left-click on various objects and links, and later on, right-click on a sentence to define a word. I hope you     enjoy!  
 
     Here, you can clearly see how Ryan’s hand movements in the glove move the mouse. The mouse goes up when his hand does, and left or right when his hand does as well. The mouse also clicks when Ryan flexes his index finder down.
 
