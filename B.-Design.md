@@ -2,16 +2,16 @@
 
 Item # | Component | Price
 ---|---|---
-1. |Arduino LilyPad| ($12.99)
-2. |LilyPad FTDI Basic Breakout Board|($16.95)
-3. |3 flex sensors |($12.95 each 4.4", $7.95 each 2.2")
-4. |Accelerometer/Gyroscope |($?)
-5. |Bluefruit EZ-Key |($19.95)
-6. |2 vibration motors |($1.95 each)
-7. |Red LED |($?)
-8. |? ?Ω resistors |($?)
-9. |Glove |($1.69)
-10. |Countless hours of Adin's time sewing |(priceless)
+1. |Arduino LilyPad| $12.99
+2. |LilyPad FTDI Basic Breakout Board|$16.95
+3. |3 flex sensors |$12.95 each 4.4", $7.95 each 2.2"
+4. |Accelerometer/Gyroscope |$?
+5. |Bluefruit EZ-Key |$19.95)
+6. |2 vibration motors |2* $1.95 each
+7. |Red LED |$?
+8. |? ?Ω resistors |$?
+9. |Glove |$1.69
+10. |Countless hours of Adin's time sewing |Priceless
 
 |Total price:| $?
 
