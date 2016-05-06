@@ -11,7 +11,7 @@ Item # | Component | Price
 7. |Red LED | $0.50
 8. |Resistors | $1.00
 9. |Glove |$1.69
-|Total price:| $96.78
+ |Total price:| $96.78
 
 ####Time Spent 
 
