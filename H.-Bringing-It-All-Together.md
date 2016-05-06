@@ -12,7 +12,9 @@ The vibrating motors are wired in parallel with each other with the positive sid
 The bluetooth is connected to ground and VCC on the breadboard and the RX and TX pins on the LilyPad.
 ![](https://docs.google.com/a/miamioh.edu/drawings/d/1APN5XJnDL7Dr-5qPO8LxR59ton_HF2_l0cGjVXYlZdI/pub?w=937&h=619)
 
- The flex sensors were sewn on top of the fingers of the glove. The gyroscope was sewn into the middle of the back of the glove. The Arduino LilyPad and bluetooth link were sewn onto the wrist-glove-extension and the mini breadboard hovered on the side. The extension on the glove has a hard insert to allow extra stability and structure for attaching materials on top. 
+ An extension on the glove with a hard insert to allow extra stability and structure for attaching materials on top. 
+ 
+The flex sensors were sewn on top of the fingers of the glove. The gyroscope was sewn into the middle of the back of the glove. The Arduino LilyPad and bluetooth link were sewn onto the wrist-glove-extension and the mini breadboard hovered on the side.
 
 ![](https://github.com/sunderrd/Glove-Controller/blob/master/Pictures/IMG_1148.JPG)
 
