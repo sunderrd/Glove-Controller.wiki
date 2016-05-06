@@ -7,3 +7,9 @@
 
 ####D. Flex Sensors
 “Flex Sensor,” Spectra Symbol. [Online]. Available at: http://www.spectrasymbol.com/flex-sensor. [Accessed: 06-May-2016]. 
+
+####E. Gyroscope
+
+####F. Bluetooth
+
+####G. Haptic Feedback
