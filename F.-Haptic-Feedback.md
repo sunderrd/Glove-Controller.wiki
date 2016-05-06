@@ -1,1 +1,7 @@
 Main Contributor: Dharini Parthasarathy
+
+#Vibration Motor
+
+This tiny motor is perfect for near-silent, but most importantly, haptic indicators. With a 2-3.6V operating range, these units shake crazily at 3V. Once anchored to a PCB or within a pocket, the unit vibrates softly but noticeably. This high quality unit comes with a 3M adhesive backing and reinforced connection wires. This unit is perfect for our purposes with the gloves. The feedback is not too sudden, loud, or excessive. It vibrates softly, but noticeably, and can give appropriate feedback from our mouse.
+
+![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2015%20Vibration%20Motor.png)
