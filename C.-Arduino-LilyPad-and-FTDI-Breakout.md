@@ -10,9 +10,9 @@ The Arduino LilyPad is towable micro controller designed to create comfortable w
 The LilyPad FTDI breakout board is used to program and power the Arduino LilyPad. The breakout board connects to the six male pins on top of the LilyPad then connects to a computer through a mini USB to USB cord. Two lights on the breakout board turn on and off while the LilyPad is programming to signal successful uploading. The LilyPad FTDI breakout board can be purchased on Amazon for about $17.
 
 ![](http://lilypadarduino.org/wp-content/uploads/LilyPadThumbs-10.jpg)
+![](http://www.kr4.us/thumbnail.asp?file=http://d2kmb61w1swc5t.cloudfront.net/images/10275_03.jpg&maxx=50&maxy=0)
 
 #####Sources: 
 “Programmer (FTDI),” LilyPad Arduino, 2012. [Online]. Available at: http://lilypadarduino.org/?p=452. [Accessed: 06-May-2016]. 
 
 “Arduino - ArduinoBoardLilyPad,” Arduino - ArduinoBoardLilyPad. [Online]. Available at: https://www.arduino.cc/en/main/arduinoboardlilypad. [Accessed: 06-May-2016]. 
-
