@@ -34,9 +34,9 @@ Connecting the chip to the Arduino requires 4 pin connections: the positive powe
 
 For more details about the chip and how it is used for a bluetooth mouse, see the [bluetooth mouse project](https://github.com/sunderrd/Bluetooth-Mouse/wiki).
 
-#### [NEXT PAGE: HAPTIC FEEDBACK](https://github.com/sunderrd/Glove-Controller/wiki/G.-Haptic-Feedback)
-
-## Sources:
+###Sources:
 - [Bluetooth Mouse Project](https://github.com/sunderrd/Bluetooth-Mouse/wiki) by Ryan Sunderhaus
 - [Bluetooth EZ-Key](https://www.adafruit.com/products/1535)
 - [Chip documentation](https://learn.adafruit.com/introducing-bluefruit-ez-key-diy-bluetooth-hid-keyboard/overview)
+
+#### [NEXT PAGE: HAPTIC FEEDBACK](https://github.com/sunderrd/Glove-Controller/wiki/G.-Haptic-Feedback)
