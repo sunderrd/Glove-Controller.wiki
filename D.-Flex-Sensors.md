@@ -13,7 +13,7 @@ The Spectra Symbol flex sensors can be purchased online through Amazon, SparkFun
 ##How to Use Spectra Flex Symbols
 The flex sensors have two tabs for soldering that extend off the sensor to allow easy mounting. One side has a thin tan end that goes from the top of the sensor all the way to the soldering tab, this end will be connected to the analog input pin, resistors for a defined voltage divider, and then ground. The other end goes from the square sections of the sensor to the soldering tab and is connected to power. Using a constant input voltage with the constant resistance on the other side of the analog input pin, voltage divider allows the varying resistance of the flex sensor to be read in through the analog pin as a voltage so the code can be designed to carryout desired tasks for the different readings. Sample code can be seen [here.](https://github.com/sunderrd/Glove-Controller/blob/master/Individual-Projects/Adin.ino)
 
-##How They Work in Our Mouse
+##How They Work With Our Mouse
 The flex sensors here are used to detect when the user wants to click or reset the gyroscope. They are attached to the thumb, pointer finger, and middle finger. They have the following functionality:
 - When the thumb is bent, the gyroscope will recalibrate and it will prevent the gyroscope from sending data to the LilyPad
 - When the pointer finger is bent sends a left-click signal
