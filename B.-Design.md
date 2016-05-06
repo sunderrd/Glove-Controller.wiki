@@ -20,10 +20,10 @@ BEAUTIFUL <3 -Adin
 
 It sucks </3 - Ryan
 
-Contri| Time
+Contributor| Time Spent
 --- | ---
-What | Do   
-I | Put    
+Dharini Parthasarathy | hrs   
+Adin Richardson | hrs   
 In | Here?
 
 
