@@ -27,12 +27,6 @@ Adin Richardson | hrs
 Ryan Sunderhaus| hrs
 Scott McCartney| hrs
 
-
-
-##Circuit(?)
-
-##Code(?)
-
 ## Some more
 
 ## Sources
