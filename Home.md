@@ -1,3 +1,9 @@
+Welcome to our final project wiki! Here, we will show you how we created our final project, a glove-controlled mouse. We first explain the project proposal and design of the project, then we talk about the contributions 
+
+Given below are the different pages in this wiki.
+
+
+
 ### Contents:
 - [A. The Plan](https://github.com/sunderrd/Glove-Controller/wiki/A.-The-Plan)
 - [B. Design](https://github.com/sunderrd/Glove-Controller/wiki/B.-Design)
