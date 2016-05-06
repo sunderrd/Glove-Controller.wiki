@@ -15,17 +15,49 @@ The circuit diagram using an Arduino Lilypad is very similar.  The MPU6050 senso
       //Serial.println("calibrating");
     }
 
-Another issue with the MPU6050 is the lack of very usable data.  The raw values are not very readable.  The MPU6050 demo (part of the MPU6050 library) was able to get the gyroscope data into Euler coordinates.  From there, we were able to have readable data that we were able to manipulate for our project. 
+Another issue with the MPU6050 is the lack of very usable data.  The raw values are not very readable.  The MPU6050 demo (part of the MPU6050 library) was able to get the gyroscope data into Euler coordinates.  From there, we were able to have readable data that we were able to manipulate for our project. The final issue I encountered with this sensor was that over an extended period of time, the gyroscope values become not very reliable.  Slight mistakes are compounded until the resting position of the user's hand may be interpreted as a tilt.
 
-*Issues
+Luckily, we were able to solve these problems.  For our group project, we waited until the sensor was calibrated.  Once that calibrateCount was reached, the most current til values were set as reference values so that we could compare them to later tilt values in the future.  Once the reference values were set, we continuously compared the Y/Z gyroscope values to the Y/Z reference values.  We did not use the X values because the computer screen is 2D, and the Y/Z orientations were most natural to the user.  The code in the loop() section is below:
 
-*How we used it
+    if(count < calibrateCount && !setRef) {
+      count++;
+      digitalWrite(LIGHT_PIN, HIGH); 
+    } else if (!setRef) {
+      refX = xDeg;
+      refY = yDeg;
+      refZ = zDeg;
+      setRef = true;   
+    } else {
+      if (!move_go) {
+        refX = xDeg;
+        refY = yDeg;
+        refZ = zDeg;
+      }
+      mouse_move_x = getMove(refZ, zDeg);
+      mouse_move_y = getMove(refY, yDeg);
+      digitalWrite(LIGHT_PIN, LOW);
+    }
 
-*Code
+To take care of the problem of the compounding error in the gyroscope values, the user could flex the thumb sensor to set new reference values. This solved the problem perfectly, and could be executed whenever error was noticed.  
 
-#### [NEXT PAGE: BLUETOOTH](https://github.com/sunderrd/Glove-Controller/wiki/F.-Bluetooth)
+As shown in the code above, the method getMove() was called. This is actually what did the calculations to determine what direction the mouse cursor should move, and how fast.  These two values, mouse_move_x and mouse_move_y, were used by the Lilypad to send values via Bluetooth to the computer's mouse cursor.  The method getMove() is shown below:
+
+    int getMove(int ref, int deg) {
+      if(abs(ref-deg) > tiltThreshold) {
+         return ((float)(ref-deg) / 180) * 80;
+      } else {
+         return 0;
+      }
+    }
+
+This code is the main addition of my sensor to our final group project.  Using this, we were able to get the mouse cursor to move in a direction that was most natural to the user.  The results were more precise than I could have hoped for, and the results can be seen in our video demo.  
 
 ###Resources
  - [MPU6050 Arduino Tutorial](http://playground.arduino.cc/Main/MPU-6050) 
  - [I2C Library](http://www.i2cdevlib.com/devices/mpu6050#source)
+ - [Complete MPU6050 Code](https://github.com/sunderrd/Glove-Controller/blob/master/LilyPad/AccelGyro.ino)
+
+
+#### [NEXT PAGE: BLUETOOTH](https://github.com/sunderrd/Glove-Controller/wiki/F.-Bluetooth)
+
 
