@@ -1,4 +1,4 @@
-Welcome to our final project wiki! Here, we will show you how we created our final project, a glove-controlled mouse. We first explain the project proposal and design of the project, then we talk about the contributions 
+Welcome to our final project wiki! Here, we will show you how we created our final project, a glove-controlled mouse. We first explain the project proposal and design of the project, then we talk about the contributions from each of our members to this project. Finally, we talk about how we brought it all together and have included a video demo of our project.
 
 Given below are the different pages in this wiki.
 
