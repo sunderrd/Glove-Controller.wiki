@@ -16,7 +16,7 @@ In my midterm project, I used the DRV2605 Haptic Motor Driver to control the vib
 
 #References
 
-[1]"Vibration Motor - ROB-08449 - SparkFun Electronics", Sparkfun.com, 2016. [Online]. Available: https://www.sparkfun.com/products/8449. [Accessed: 01- May- 2016].
+[1] "Vibration Motor - ROB-08449 - SparkFun Electronics", Sparkfun.com, 2016. [Online]. Available: https://www.sparkfun.com/products/8449. [Accessed: 01- May- 2016].
 
 #Data Sheet    
 
