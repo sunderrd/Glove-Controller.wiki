@@ -24,6 +24,8 @@ Scott McCartney| hrs
 
 ## Some more
 
+#### [NEXT PAGE: ARDUINO LILYPAD](https://github.com/sunderrd/Glove-Controller/wiki/C.-Arduino-LilyPad)
+
 ## Sources
 - [Arduino LilyPad](http://www.amazon.com/FICBOX®-LilyPad-Arduino-Board-ATmega328P/dp/B016KA735I?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o04_s00)
 -[LilyPad FTDI Breakout](http://www.amazon.com/LilyPad-FTDI-Basic-Breakout-5V/dp/B005K0MYPE?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00)
