@@ -3,7 +3,7 @@ Wireless mice. Multitouch trackpads. That little nub thing in the middle of the 
 
 ## The Features
 - Hand movement corresponds to the movement of the cursor on the screen
-- Flexing the thumb will recalibrate the gyroscope.
+- Flexing the thumb will recalibrate the gyroscope. It will also prevent the gyroscope from sending data to the Lilypad.
 - If the pointer finger is bent, it will send a left-click signal
 - If the pointer and middle fingers are bent, it will send a right-click signal
 - The glove can be connected to any bluetooth enabled device capable of being controlled a bluetooth HID device
