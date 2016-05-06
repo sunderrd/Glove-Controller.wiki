@@ -20,7 +20,7 @@ Contributor| Time Spent
 Dharini Parthasarathy | 20 hrs   
 Adin Richardson | 25 hrs   
 Ryan Sunderhaus| 1,000 million hrs
-Scott McCartney| hrs
+Scott McCartney| 18 hrs
 
 ## Some more
 
@@ -30,6 +30,6 @@ Scott McCartney| hrs
 - [Arduino LilyPad](http://www.amazon.com/FICBOX®-LilyPad-Arduino-Board-ATmega328P/dp/B016KA735I?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o04_s00)
 -[LilyPad FTDI Breakout](http://www.amazon.com/LilyPad-FTDI-Basic-Breakout-5V/dp/B005K0MYPE?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00)
 - [Flex sensors](http://www.amazon.com/SPECTRA-SYMBOL-FS-L-0112-103-ST-SYMBOLFLEX-SENSOR/dp/B005T8743E?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s01)
-- [Accelerometer/Gyroscope]()
+- [Accelerometer/Gyroscope](http://www.amazon.com/SMAKN%C2%AE-Arduino-MPU-6050-gyroscope-accelerometer/dp/B00NH8Z6BU/ref=sr_1_2?ie=UTF8&qid=1462562154&sr=8-2&keywords=mpu6050)
 - [Bluefruit EZ-Key](https://www.adafruit.com/products/1535)
 - [Vibration motors](https://www.sparkfun.com/products/8449)
