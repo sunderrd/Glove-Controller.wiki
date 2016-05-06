@@ -15,9 +15,10 @@ Total price: $?
 ####Time Spent (maybe a table here? (Dharini lets see your table skills))
 
 Check out my skills -Dharini
+
 BEAUTIFUL <3 -Adin
 
-Activity | Time
+Contri| Time
 --- | ---
 What | Do   
 I | Put   
