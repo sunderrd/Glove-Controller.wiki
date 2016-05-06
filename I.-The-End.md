@@ -6,7 +6,7 @@ The biggest issue we faced was working through the learning curve of a new way t
 ## The Demo
 Our demo is a video of a user manipulating a game of chess using the glove.
 
-[Video Source CHANGE THIS](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+<a href="Link">![](Image)</a>
 
 ####Transcript
 
