@@ -52,9 +52,5 @@ As shown in the code above, the method getMove() was called. This is actually wh
 
 This code is the main addition of my sensor to our final group project.  Using this, we were able to get the mouse cursor to move in a direction that was most natural to the user.  The results were more precise than I could have hoped for, and the results can be seen in our video demo.  
 
-###Sources
- - [MPU6050 Arduino Tutorial](http://playground.arduino.cc/Main/MPU-6050) 
- - [I2C Library](http://www.i2cdevlib.com/devices/mpu6050#source)
- - [Complete MPU6050 Code](https://github.com/sunderrd/Glove-Controller/blob/master/LilyPad/AccelGyro.ino)
 
 #### [NEXT PAGE: BLUETOOTH](https://github.com/sunderrd/Glove-Controller/wiki/F.-Bluetooth)
