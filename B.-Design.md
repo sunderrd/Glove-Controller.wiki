@@ -17,7 +17,7 @@ Item # | Component | Price
 
 Contributor| Time Spent
 --- | ---
-Dharini Parthasarathy | hrs   
+Dharini Parthasarathy | 20 hrs   
 Adin Richardson | 25 hrs   
 Ryan Sunderhaus| hrs
 Scott McCartney| hrs
