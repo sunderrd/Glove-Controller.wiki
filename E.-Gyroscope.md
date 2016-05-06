@@ -23,7 +23,7 @@ Another issue with the MPU6050 is the lack of very usable data.  The raw values 
 
 *Code
 
-#### [NEXT PAGE: BLUETOOTH](https://github.com/sunderrd/Glove-Controller/wiki/E.-Bluetooth)
+#### [NEXT PAGE: BLUETOOTH](https://github.com/sunderrd/Glove-Controller/wiki/F.-Bluetooth)
 
 ###Resources
  - [MPU6050 Arduino Tutorial](http://playground.arduino.cc/Main/MPU-6050) 
