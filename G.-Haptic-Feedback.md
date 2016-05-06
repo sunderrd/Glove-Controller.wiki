@@ -6,6 +6,10 @@ This tiny motor is perfect for near-silent, but most importantly, haptic indicat
 
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2015%20Vibration%20Motor.png)
 
+#References
+
+[1]"Vibration Motor - ROB-08449 - SparkFun Electronics", Sparkfun.com, 2016. [Online]. Available: https://www.sparkfun.com/products/8449. [Accessed: 01- May- 2016].
+
 #Data Sheet    
 
 [Vibration Motor](https://cdn.sparkfun.com/datasheets/Robotics/B1034.FL45-00-015.pdf)
