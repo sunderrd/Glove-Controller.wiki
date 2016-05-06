@@ -14,6 +14,8 @@ Total price: $?
 
 ####Time Spent (maybe a table here? (Dharini lets see your table skills))
 
+Check out my skills -Dharini
+
 Activity | Time
 --- | ---
 What | Do   
