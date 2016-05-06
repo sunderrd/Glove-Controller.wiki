@@ -22,7 +22,6 @@ Adin Richardson | 25 hrs
 Ryan Sunderhaus| 1,000 million hrs
 Scott McCartney| 18 hrs
 
-##Some more
 
 ### Sources
 - [Arduino LilyPad](http://www.amazon.com/FICBOX®-LilyPad-Arduino-Board-ATmega328P/dp/B016KA735I?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o04_s00)
