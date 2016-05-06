@@ -29,4 +29,4 @@ As the project is under strict time constraints, some features may not come to f
 - An accelerometer that works alongside the gyroscope to accurately portray the user's hand movements
 - Bluefruit EZ-Key will be replaced with EZ-Link module and connect with custom Mac application to provide scrolling and multi-touch gestures available on Apple trackpads
 
-#### [NEXT PAGE: THE DESIGN](https://github.com/sunderrd/Glove-Controller/wiki/B.-The-Design)
+#### [NEXT PAGE: THE DESIGN](https://github.com/sunderrd/Glove-Controller/wiki/B.-The-Basics)
