@@ -1,4 +1,4 @@
-### Circuit
+## Circuit
 The LilyPad with FTDI breakout board for power was the center of our circuit. We then had a mini breadboard, instead of the large one shown in the diagram below, that connected the flex sensors, LED and their resistors to the ground, power, and LilyPad pin. 
 
 The flex sensors connected to an analog input pin, resistor then ground on one side and to VCC on the other side.
@@ -18,7 +18,7 @@ The flex sensors were sewn on top of the fingers of the glove. The gyroscope was
 
 ![](https://github.com/sunderrd/Glove-Controller/blob/master/Pictures/IMG_1148.JPG)
 
-### Code
+## Code
 
 
 #### [NEXT PAGE: THE END](https://github.com/sunderrd/Glove-Controller/wiki/I.-The-End)
