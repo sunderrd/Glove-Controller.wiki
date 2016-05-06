@@ -32,4 +32,4 @@ Scott McCartney| hrs
 - [Flex sensors](http://www.amazon.com/SPECTRA-SYMBOL-FS-L-0112-103-ST-SYMBOLFLEX-SENSOR/dp/B005T8743E?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s01)
 - [Accelerometer/Gyroscope]()
 - [Bluefruit EZ-Key](https://www.adafruit.com/products/1535)
-- [Vibration motors]()
+- [Vibration motors](https://www.sparkfun.com/products/8449)
