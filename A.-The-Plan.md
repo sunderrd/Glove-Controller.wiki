@@ -28,3 +28,5 @@ The gyroscope will be used because we do not want an absolute orientation of the
 As the project is under strict time constraints, some features may not come to fruition. Should the necessary time be available, some additional features that will be incorporated into the project could include
 - An accelerometer that works alongside the gyroscope to accurately portray the user's hand movements
 - Bluefruit EZ-Key will be replaced with EZ-Link module and connect with custom Mac application to provide scrolling and multi-touch gestures available on Apple trackpads
+
+#### [NEXT PAGE: THE DESIGN](https://github.com/sunderrd/Glove-Controller/wiki/B.-The-Design)
