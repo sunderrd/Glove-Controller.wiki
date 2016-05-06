@@ -2,7 +2,6 @@
 
 Item # | Component | Price
 ---|---|---
-
 1. |Arduino LilyPad| ($12.99)
 2. |LilyPad FTDI Basic Breakout Board|($16.95)
 3. |3 flex sensors |($12.95 each 4.4", $7.95 each 2.2")
