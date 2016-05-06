@@ -7,10 +7,10 @@ Flex sensors are made by many different brands, but for this project Spectra Sym
 
 The sensors are very durable, effective for a life cycle of >one million bends. They are accurate and within a temperature range of -35 degrees Celsius to 80 degrees Celsius.
 
-###How to Purchase
+##How to Purchase
 The Spectra Symbol flex sensors can be purchased online through Amazon, SparkFun, Mouser Electronics, or DigiKey. Spectra Symbol can also customize sensors for specific uses. The 2.2” sensors cost $7.95 and the 4.4” sensors cost $12.95. 
 
-###How to Use Spectra Flex Symbols
+##How to Use Spectra Flex Symbols
 The flex sensors have two tabs for soldering that extend off the sensor to allow easy mounting. One side has a thin tan end that goes from the top of the sensor all the way to the soldering tab, this end will be connected to the analog input pin, resistors for a defined voltage divider, and then ground. The other end goes from the square sections of the sensor to the soldering tab and is connected to power. Using a constant input voltage with the constant resistance on the other side of the analog input pin, voltage divider allows the varying resistance of the flex sensor to be read in through the analog pin as a voltage so the code can be designed to carryout desired tasks for the different readings. Sample code can be seen [here.](https://github.com/sunderrd/Glove-Controller/blob/master/Individual-Projects/Adin.ino)
 
 #### [NEXT PAGE: GYROSCOPE](https://github.com/sunderrd/Glove-Controller/wiki/E.-Gyroscope)
