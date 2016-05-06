@@ -6,7 +6,7 @@ Given below are the different pages in this wiki.
 
 ### Contents:  
 [A. The Plan](https://github.com/sunderrd/Glove-Controller/wiki/A.-The-Plan)  
-[B. Design](https://github.com/sunderrd/Glove-Controller/wiki/B.-Design)  
+[B. The Design](https://github.com/sunderrd/Glove-Controller/wiki/B.-Design)  
 [C. Arduino LilyPad and FDTI Breakout](https://github.com/sunderrd/Glove-Controller/wiki/C.-Arduino-LilyPad-and-FTDI-Breakout)  
 [D. Flex Sensors](https://github.com/sunderrd/Glove-Controller/wiki/D.-Flex-Sensors)  
 [E. Gyroscope](https://github.com/sunderrd/Glove-Controller/wiki/E.-Gyroscope)  
