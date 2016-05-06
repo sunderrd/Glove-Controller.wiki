@@ -17,10 +17,4 @@ The breakout board connects to the six male pins on top of the LilyPad then conn
 
 #### [NEXT PAGE: FLEX SENSORS](https://github.com/sunderrd/Glove-Controller/wiki/D.-Flex-Sensors)
 
-#####Sources: 
-“Programmer (FTDI),” LilyPad Arduino, 2012. [Online]. Available at: http://lilypadarduino.org/?p=452. [Accessed: 06-May-2016]. 
 
-“Arduino - ArduinoBoardLilyPad,” Arduino - ArduinoBoardLilyPad. [Online]. Available at: https://www.arduino.cc/en/main/arduinoboardlilypad. [Accessed: 06-May-2016]. 
-
-
-“LilyPad FTDI Basic Breakout - 5V,” Karlsson Robotics. [Online]. Available at: http://www.kr4.us/lilypad-ftdi-basic-breakout-5v.html?gclid=ciac9t-hxswcfqepaqodd7ucxw. [Accessed: 06-May-2016]. 
