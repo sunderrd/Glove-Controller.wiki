@@ -10,7 +10,7 @@ Given below are the different pages in this wiki.
 [C. Arduino LilyPad and FDTI Breakout](https://github.com/sunderrd/Glove-Controller/wiki/C.-Arduino-LilyPad-and-FTDI-Breakout)  
 [D. Flex Sensors](https://github.com/sunderrd/Glove-Controller/wiki/D.-Flex-Sensors)  
 [E. Gyroscope](https://github.com/sunderrd/Glove-Controller/wiki/E.-Gyroscope)  
-[F. Bluetooth Chip](https://github.com/sunderrd/Glove-Controller/wiki/F.-Bluetooth-Module)  
+[F. Bluetooth Chip](https://github.com/sunderrd/Glove-Controller/wiki/F.-Bluetooth)  
 [G. Haptic Feedback](https://github.com/sunderrd/Glove-Controller/wiki/G.-Haptic-Feedback)  
 [H. Bringing It All Together](https://github.com/sunderrd/Glove-Controller/wiki/H.-Bringing-It-All-Together)  
 [I. The End](https://github.com/sunderrd/Glove-Controller/wiki/I.-The-End)  
