@@ -14,3 +14,4 @@ Given below are the different pages in this wiki.
 [G. Haptic Feedback](https://github.com/sunderrd/Glove-Controller/wiki/G.-Haptic-Feedback)  
 [H. Bringing It All Together](https://github.com/sunderrd/Glove-Controller/wiki/H.-Bringing-It-All-Together)  
 [I. The End](https://github.com/sunderrd/Glove-Controller/wiki/I.-The-End)  
+[J. References](https://github.com/sunderrd/Glove-Controller/wiki/J.-References)
