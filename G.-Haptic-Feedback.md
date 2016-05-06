@@ -16,7 +16,7 @@ We use the analogWrite(pin, value) function to send a PWM value to the vibration
 
 In my midterm project, I used the DRV2605 Haptic Motor Driver to control the vibration motor. To use the motor driver, we needed the A4 and A5 pins. Unfortunately, the gyroscope needed the same pins to work as well. Originally, we planned on connecting the motor driver to the Arduino Uno and the gyroscope to the Arduino Lilypad. We then modified our project so that all components connected to only the Lilypad. This was done to increase the usability of the glove. In order to do this, we decided to use just the vibration motor and not the motor driver.  
 
-# [NEXT PAGE: BRINGING IT ALL TOGETHER](https://github.com/sunderrd/Glove-Controller/wiki/H.-Bringing-It-All-Together)
+### [NEXT PAGE: BRINGING IT ALL TOGETHER](https://github.com/sunderrd/Glove-Controller/wiki/H.-Bringing-It-All-Together)
 
 #References
 
