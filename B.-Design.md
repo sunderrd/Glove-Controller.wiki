@@ -24,7 +24,9 @@ Contributor| Time Spent
 --- | ---
 Dharini Parthasarathy | hrs   
 Adin Richardson | hrs   
-In | Here?
+Ryan Sunderhaus| hrs
+Scott McCartney| hrs
+
 
 
 ##Circuit(?)
