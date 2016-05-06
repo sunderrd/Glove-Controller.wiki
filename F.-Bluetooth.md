@@ -8,7 +8,7 @@ Main contributor: Ryan Sunderhaus
 - Weight: 4.41g
 
 ![Bluefruit EZ-Key](https://cdn-learn.adafruit.com/guides/images/000/000/379/medium800/1535_LRG.jpg?1448301430)  
-[*Image from [Adafruit](https://learn.adafruit.com/introducing-bluefruit-ez-key-diy-bluetooth-hid-keyboard/overview)*]
+*[Image from [Adafruit](https://learn.adafruit.com/introducing-bluefruit-ez-key-diy-bluetooth-hid-keyboard/overview)]*
 
 A Bluefruit EZ-Key was used as the bluetooth module to communicate with a personal computer and send standard HID commands, such as cursor movement and button commands. The chip was developed by and purchased from Adafruit. The chip can connect with any standard-bluetooth-enabled device, and can be paired by pressing the pair button on the device, while selecting it as the mouse device on the computer, tablet, or other device, as one would do with any other bluetooth mouse.
 
