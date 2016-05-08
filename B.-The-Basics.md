@@ -19,7 +19,7 @@ Contributor| Time Spent
 --- | ---
 Dharini Parthasarathy | 20 hrs   
 Adin Richardson | 25 hrs   
-Ryan Sunderhaus| 1,000 million hrs
+Ryan Sunderhaus| 25 hrs
 Scott McCartney| 18 hrs
 
 
