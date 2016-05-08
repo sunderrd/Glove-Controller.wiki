@@ -19,6 +19,64 @@ The flex sensors were sewn on top of the fingers of the glove. The gyroscope was
 ![](https://github.com/sunderrd/Glove-Controller/blob/master/Pictures/IMG_1148.JPG)
 
 ## Code
+To incorporate all the code together, the functions controlling each chip were relocated under their own tabs and modified to have one or two main functions to be controlled by the main `loop()` and `setup()` functions.
 
+    //--Setup
+    void setup() {
+      Serial.begin(9600);
+      pinMode(LIGHT_PIN, OUTPUT);
+      gyro_setup();
+    }
+
+    //--Loop
+    void loop() {
+      gyro_loop();
+      if (!move_go) {
+        mouse_move_x = 0;
+        mouse_move_y = 0;
+      }
+      int mouse_buttons = read_flex();
+      if (setRef) mouse_command(mouse_buttons, mouse_move_x, mouse_move_y);
+      if (mouse_buttons & 0b11 != 0) vibe_start = true;
+      vibe();
+    }
+
+Variables for the relative x and y movements of the mouse, which are sent to the bluetooth module were made to be globals, and modified by the `gyro()` function and then used by the `mouse_command()` function. These values are also reset to zero when the thumb is pressed (`move_go` is `LOW`) in order to halt all movement of the mouse while it is recalibrating the reference values, as well as allow the user a way to prevent additional movement, should he or she need to adjust their hand position.
+
+    //--Globals
+    int mouse_move_x, mouse_move_y;
+    unsigned long vibe_time;
+    boolean vibe_start;
+    boolean setRef;
+    boolean move_go;
+
+In addition, the setRef variable from the gyroscope functions was made a global variable in order to allow the `mouse_command()` function to only be used after the gyroscope is finished calibrating.
+
+The `vibe_start` variable is also set to `true` when there is a mouse button value being sent to the bluetooth module, in order to cue feedback to the vibration motors.
+
+In addition, all the pin assignments and constants were relocated to a single header file.
+
+    #ifndef LilyPad_h
+    #define LilyPad_h
+
+    //--Pins
+    #define THUMB_PIN   A3
+    #define INDEX_PIN   A2
+    #define MIDDLE_PIN  A1
+    #define VIBE_PIN    9
+    #define LIGHT_PIN   12
+    #define RX      0
+    #define TX      1
+
+    //--Flex sensor thresholds
+    const int THUMB_THRESHOLD = 235;
+    const int INDEX_THRESHOLD = 425;
+    const int MIDDLE_THRESHOLD = 375;
+
+    //--Vibration constants
+    const int VIBE_MAX = 1000;
+    const int VIBE_LENGTH = 150;
+
+    #endif
 
 #### [NEXT PAGE: THE END](https://github.com/sunderrd/Glove-Controller/wiki/I.-The-End)
