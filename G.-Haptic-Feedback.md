@@ -8,7 +8,7 @@ This tiny motor is perfect for near-silent, but most importantly, haptic indicat
 
 ##Code
 
-The vibration motors are controlled by the `vibe()` function, which activates the vibration motors whenever there is a mouse button command being sent to the computer. These motors are controlled by using PWM to allow different levels of vibration, which is done by using 'analogWrite()`. When it is activated, the vibration motors are ramped up to the max value in order to prevent startling the user with a sudden shock.
+The vibration motors are controlled by the `vibe()` function, which activates the vibration motors whenever there is a mouse button command being sent to the computer. These motors are controlled by using PWM to allow different levels of vibration, which is done by using `analogWrite()`. When it is activated, the vibration motors are ramped up to the max value in order to prevent startling the user with a sudden shock.
 
     void vibe() {  
       //-Ramp up
