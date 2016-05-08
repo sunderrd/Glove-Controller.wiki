@@ -19,5 +19,26 @@ The flex sensors here are used to detect when the user wants to click or reset t
 - When the pointer finger is bent sends a left-click signal
 - When the pointer and middle fingers are bent sends a right-click signal
 
+### Code
+
+The flex sensors are controlled by a single function, `read_flex()`, which returns an int representing the button commands that can then be used by the bluetooth module (see [Bluetooth](https://github.com/sunderrd/Glove-Controller/wiki/F.-Bluetooth)).
+
+To start, the values read by the three analog pins are stored to the variables `thumb_val`, `index_val` and `middle_val`.
+
+    int thumb_val = analogRead(THUMB_PIN);
+    int index_val = analogRead(INDEX_PIN);
+    int middle_val = analogRead(MIDDLE_PIN);
+
+Secondly, the output variable is calculated, based on whether the index and middle finger values surpass the preset threshold to indicate a click. If just the index finger is bent, then a left-click value is set. If both the left and right fingers are bent, then a right-click value is set.
+
+    //-Create vibe_command
+    if (index_val < INDEX_THRESHOLD) {
+      if (middle_val < MIDDLE_THRESHOLD) mouse_buttons |= (1 << 1);
+      else mouse_buttons |= (1 << 0);
+    }
+
+Lastly, before the output value is returned, a global boolean value `move_go` is set to indicate whether the thumb is bent, which is later used to allow the x and y movements to be halted and the gyroscope reference values to be reset.
+
+    move_go = thumb_val >= THUMB_THRESHOLD;
 
 #### [NEXT PAGE: GYROSCOPE](https://github.com/sunderrd/Glove-Controller/wiki/E.-Gyroscope)
