@@ -40,6 +40,8 @@ After the vibration motors are finished ramping to their maximum value, the `vib
       return out;
     }
 
+The primary purpose of the timer is to prevent the vibration from continuing forever, but also providing a minimum time length that the vibration will occur. Therefore, the vibration will still continue to occur if the user holds their fingers in a bent position, to indicate to the user that he or she is still holding the button, and can thereby use techniques such as dragging, while still having the vibration end after releasing their fingers.
+
 ##Modification
 
 In my midterm project, I used the DRV2605 Haptic Motor Driver to control the vibration motor. To use the motor driver, we needed the A4 and A5 pins. Unfortunately, the gyroscope needed the same pins to work as well. Originally, we planned on connecting the motor driver to the Arduino Uno and the gyroscope to the Arduino Lilypad. We then modified our project so that all components connected to only the Lilypad. This was done to increase the usability of the glove. In order to do this, we decided to use just the vibration motor and not the motor driver.  
