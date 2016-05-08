@@ -1,7 +1,9 @@
 ## The Results
 The goals of our group project we initially set were accomplished. We were able to move the mouse on the computer screen based off the user tilting the glove.  We could execute left and right clicks, with feedback to the glove.  All of this was communicated from the Arduino to the computer through Bluetooth, and the glove was almost as effective as just using a standard mouse.  
 
-The biggest issue we faced was working through the learning curve of a new way to use a mouse. The gloves sensitivity was one of the main issues because it was significantly different than that of a traditional mouse, but with a little more practice we could have gotten quicker and smoother in using our bluetooth mouse but we were happy with the overall outcome. 
+The biggest issue we faced was working through the learning curve of a new way to use a mouse. The gloves sensitivity was one of the main issues because it was significantly different than that of a traditional mouse, but with a little more practice we could have gotten quicker and smoother in using our bluetooth mouse but we were happy with the overall outcome.
+
+Unfortunately, the additional features that we considered incorporating into the project, such as accelerometer control and multi-touch gestures were not feasible inclusions with the resources we had and the time allotted to create the project. 
 
 ## The Demo
 Our demo is a video of a user manipulating a game of chess using the glove.
